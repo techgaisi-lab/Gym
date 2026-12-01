@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym</string>
+    <string name="channel_workout">Laufendes Training</string>
+    <string name="channel_workout_desc">Zeigt Trainingsdauer und Pause, solange ein Training läuft.</string>
+    <string name="channel_rest">Pause vorbei</string>
+    <string name="channel_rest_desc">Meldet sich, wenn deine Satzpause abgelaufen ist.</string>
+</resources>
